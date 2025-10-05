@@ -15,7 +15,7 @@ This project aims to predict students’ academic performance using a deep learn
 
 1. Clone the repository:
     ```bash
-    git clone git remote add origin https://github.com/alperenndemirbas/Academic-Performance-Deep-Learning-Regression.git
+    git clone https://github.com/alperenndemirbas/Academic-Performance-Deep-Learning-Regression.git
     cd academic-performance-deep-learning-regression
     ```
 
